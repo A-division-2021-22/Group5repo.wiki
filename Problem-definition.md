@@ -3,15 +3,38 @@
      Automatic Feeder for street dogs .
    
      * Need statement* : 
+      Automatic Feeder for animals and birds .This feeder can be placed indoors and outdoors to supply food and water to dogs .
           
 
 
 |Sr.no |Questions |Answers| Objective /Function/ Constraint |
 |------|----------|-------|---------------------------------|
 |1.|Should be the machine be automatic or manual |The machine should be semiautomatic. |Objective|
-|2.| What Should be the size of machine |Length 2100mm Width 550mm height 1500mm .|Constraint|
-|3.| What Should be the shape of machine |Upper part must be round and lower part must be cylindrical| Objective|
-|4.|What should be the weight of automatic feeder machine |Weight : 2kg 90g ;dimension: 47.1*22.1*31.4centimeters|Constraints|
+|2.| What should be the size of machine |Length 2100mm Width 550mm height 1500mm .|Constraint|
+|3.| What should be the shape of machine |Upper part must be round and lower part must be cylindrical| Objective|
+|4.|What should be the weight of automatic feeder machine |Weight : 2kg 90g ;dimension: 47.1,22.1,31.4|Constraints|
 |5.|The machine is only for dogs or other animals| All street dogs |Objective|
+|6.|Should the machine be controlled from one place to another |Yes |Function |
+|7.|What are materials used in designing this machine |Arduino UNO ,4*4 matrix keypad , push button ,servo motor etc. |Objective |
+|8.|Can the machine be made from toxic and chemicals ? |No |Objective |
+|9.|What all the ingredients the machine can hold ? |It should be hold sufficient food and water |Function |
+|10.|Can the machine sense the animals and give food and water? |Yes |Objective |
+|11. |Do you require any kind of sensor ?|Yes |Objective |
+|12.|How does the sensor work in machine |The machine should identify animal and how much food it requires | Function |
+|13.|How much quantity of food it can store ? |It can hold 24 cups of food |Constraints |
+|14. |How much litress of water it can store ? |It can store 2 litress of water |Constraints |
+|15.|For how many days of food will be sufficient | 1 day | Constraints |
+|16.|For how many hours does the machine works ? |Work for longer hours | Function |
+|17.|Does the machine harm any animals ?|No | Function |
+|18.|How much machine can cost ?|It should not Exceed 3000 RS |Constraints |
+|19.|What should be the colour of the machine |Black or Grey |Objective |
+
+
+
+
+
+
+
+
          
    
