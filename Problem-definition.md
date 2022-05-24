@@ -5,7 +5,7 @@
      * Need statement* : 
       Automatic Feeder for animals and birds .This feeder can be placed indoors and outdoors to supply food and water to dogs .
           
-
+1.1 Question and Answer
 
 |Sr.no |Questions |Answers| Objective /Function/ Constraint |
 |------|----------|-------|---------------------------------|
@@ -28,6 +28,17 @@
 |17.|Does the machine harm any animals ?|No | Function |
 |18.|How much machine can cost ?|It should not Exceed 3000 RS |Constraints |
 |19.|What should be the colour of the machine |Black or Grey |Objective |
+
+
+1.2 Basic Survey and requirements
+|Sr.no| Observations from survey | Requirements |
+|-----|--------------------------|--------------|
+|1.|Weight of machine |It should be portable and easy to carry |
+|2.|Cost of machine |Machine should be made from minimum cost |
+|3.|Quantity of food it can store |It can hold up to 24 cups of food | 
+|4.|Food will be sufficient for| It should be sufficient for 1 day |
+|5.|Working of machine requires |It should work for longer hours |
+|6.|Materials to be used |It must be non toxic and light weight |
 
 
 
