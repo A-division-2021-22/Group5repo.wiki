@@ -49,6 +49,12 @@
 |3.|Machine should have some sensors to sense the dog or cat|
 |4.|Machine should be made of wood or polymer|
 |5.|Machine should be compact in size|
+1.4 Identifying constraints
+|1.|Machine should be light weighted|
+|2.|Dimensions are 1.5ft*1.5ft*1.5ft|
+|3.|Machine should store 100-200gms quantity of food|
+|4.|Machine should store 2lt of water|
+
 
 
 
