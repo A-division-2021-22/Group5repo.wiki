@@ -41,6 +41,16 @@
 |6.|Materials to be used |It must be non toxic and light weight |
 
 
+1.3 Identifying Clients Objective
+|Sr.no| Objectives|
+|-----|-----------|
+|1.|Machine should be semiautomatic|
+|2.|Machine should be used for dogs and cats|
+|3.|Machine should have some sensors to sense the dog or cat|
+|4.|Machine should be made of wood or polymer|
+|5.|Machine should be compact in size|
+
+
 
 
 
