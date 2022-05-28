@@ -77,7 +77,7 @@ Design a semiautomatic feeder machine, which is light weighted .It should have 1
 |4.| machine should work for long hours|
 |5.| machine should be movable|
 
-PROBLEM DEFINIATION VERSION 1.3:-
+PROBLEM DEFINITION VERSION 1.3:-
 Design a semi automatic feeder machine, which is able to do accurate and hygiene process. it should be portable and user friendly. Machine should not exceed dimension 1.5ft 1.5ft 1.5ft,budget should not exceed RS-3000 and it should work for longer hours machine should give a signal or indication that the process of providing food and water is completed.
 
 
