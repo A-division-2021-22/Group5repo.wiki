@@ -57,8 +57,7 @@
 |2.|Dimensions are 1.5ft*1.5ft*1.5ft|
 |3.|Machine should store 100-200gms quantity of food|
 |4.|Machine should store 2lt of water|
-
-
+|5.|Cost of the machine should not exceed RS-3000|
 
 
 
