@@ -51,7 +51,7 @@
 |5.|Machine should be compact in size|
 
 
-Problem definition version 1.1 : 
+PROBLEM DEFINITION VERSION 1.1 : 
 Design a semiautomatic feeder machine which is portable , hygienic and user friendly.
 
 1.4 IDENTIFYING CONSTRAINTS:
@@ -63,7 +63,7 @@ Design a semiautomatic feeder machine which is portable , hygienic and user frie
 |4.|Machine should store 2lt of water|
 |5.|Cost of the machine should not exceed RS-3000|
 
-Problem definition version 1.2 : 
+PROBLEM DEFINITION VERSION  1.2 : 
 Design a semiautomatic feeder machine, which is light weighted .It should have 1.5ft ,1.5ft.1.5ft dimensions .It should store maximum of 100 to 200 gms  quantity of food and it should hold 2 litres of water. It should not exceed Rs-3000 and it should work for longer hours .  
 
 
