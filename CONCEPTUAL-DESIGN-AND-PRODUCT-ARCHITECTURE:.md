@@ -1,4 +1,4 @@
-# Establishing functions
+# # Establishing functions
 |Sr.no |Sub functions |Means 1| Means 2| Means 3| Means 4|
 |------|--------------|-------|---------|--------|-------|
 |1|Storage|
