@@ -1,8 +1,6 @@
-# 1 "PROBLEM DEFINITION"
-      # ## AUTOMATIC FEEDER FOR DOGS
-
-     ## NEED STATEMENT
-      Automatic Feeder for animals and birds .This feeder can be placed indoors and outdoors to supply food and water to dogs .
+# 1.Problem Definition
+# Need statement:
+    automatic feeder for animals. this feeder can be placed indoors and outdoors to supply food and water.
           
 # 1.1 Questions and answers
 
