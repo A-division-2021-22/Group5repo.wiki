@@ -1,6 +1,6 @@
 # Establishing functions
-|Sr.no |Sub functions |
-|------|--------------|
+|Sr.no |Sub functions |Means 1|Means2 |Means3 |Means4|
+|------|--------------|-------|-------|-------|-------|
 |1|Storage|
 |2|material|
 |3|sensor|
