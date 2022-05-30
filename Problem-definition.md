@@ -1,11 +1,11 @@
-1. ** PROBLEM DEFINITION**
+# 1 "PROBLEM DEFINITION"
       
      AUTOMATIC FEEDER MACHINE FOR DOGS
    
       NEED STATEMENT:
       Automatic Feeder for animals and birds .This feeder can be placed indoors and outdoors to supply food and water to dogs .
           
-1.1 QUESTION AND ANSWER:
+1.1##" QUESTIONS AND ANSWERS " 
 
 |Sr.no |Questions |Answers| Objective /Function/ Constraint |
 |------|----------|-------|---------------------------------|
