@@ -1,11 +1,10 @@
 # 1 "PROBLEM DEFINITION"
-      
-     AUTOMATIC FEEDER MACHINE FOR DOGS
-   
-      NEED STATEMENT:
+      # ## AUTOMATIC FEEDER FOR DOGS
+
+     ## NEED STATEMENT
       Automatic Feeder for animals and birds .This feeder can be placed indoors and outdoors to supply food and water to dogs .
           
-1.1##" QUESTIONS AND ANSWERS " 
+# 1.1 Questions and answers
 
 |Sr.no |Questions |Answers| Objective /Function/ Constraint |
 |------|----------|-------|---------------------------------|
@@ -30,7 +29,7 @@
 |19.|What should be the colour of the machine |Black or Grey |Objective |
 
 
-1.2 BASIC SURVEY AND REQUIREMENTS:
+# 1.2 Basic survey and requirements
 |Sr.no| Observations from survey | Requirements |
 |-----|--------------------------|--------------|
 |1.|Weight of machine |It should be portable and easy to carry |
@@ -41,7 +40,7 @@
 |6.|Materials to be used |It must be non toxic and light weight |
 
 
-1.3 IDENTIFYING CLIENTS OBJECTIVES:
+# 1.3 Identifying clients objectives
 |Sr.no| Objectives|
 |-----|-----------|
 |1.|Machine should be semiautomatic|
@@ -51,10 +50,10 @@
 |5.|Machine should be compact in size|
 
 
-PROBLEM DEFINITION VERSION 1.1 : 
+# Problem definition version 1.1
 Design a semiautomatic feeder machine which is portable , hygienic and user friendly.
 
-1.4 IDENTIFYING CONSTRAINTS:
+# 1.4 Identifying clients objectives
 |Sr.no |Constraints|
 |------|-----------|
 |1.|Machine should be light weighted|
@@ -63,12 +62,11 @@ Design a semiautomatic feeder machine which is portable , hygienic and user frie
 |4.|Machine should store 2lt of water|
 |5.|Cost of the machine should not exceed RS-3000|
 
-PROBLEM DEFINITION VERSION  1.2 : 
+# Problem definition version 1.2
 Design a semiautomatic feeder machine, which is light weighted .It should have 1.5ft ,1.5ft.1.5ft dimensions .It should store maximum of 100 to 200 gms  quantity of food and it should hold 2 litres of water. It should not exceed Rs-3000 and it should work for longer hours .  
 
 
-
-1.5 ESTABLISH FUNCTIONS:
+# 1.5 Establish functions
 |Sr.no| Functions|
 |-----|-----------|
 |1.|Machine should provide sufficient food|
@@ -77,7 +75,7 @@ Design a semiautomatic feeder machine, which is light weighted .It should have 1
 |4.| machine should work for long hours|
 |5.| machine should be movable|
 
-PROBLEM DEFINITION VERSION 1.3:-
+# Problem definition version 1.3
 Design a semi automatic feeder machine, which is able to do accurate and hygiene process. it should be portable and user friendly. Machine should not exceed dimension 1.5ft 1.5ft 1.5ft,budget should not exceed RS-3000 and it should work for longer hours machine should give a signal or indication that the process of providing food and water is completed.
 
 
