@@ -1,17 +1,9 @@
-2.1 ESTABLISHING FUNCTIONS
+# Establishing functions
+|Sr.no |Sub functions |Means 1| Means 2| Means 3| Means 4|
+|------|--------------|-------|---------|--------|-------|
+|1|Storage|
 
-     1.STORAGE
-
-     2.MATERIAL
   
-     3.SENSOR
-
-     4.HEALTH MAINTAINEANCE
- 
-     5.WHEELS
-
-     6.CONNECTION WIRES
-     
 2.2  FUNCTION TREE
 
 
