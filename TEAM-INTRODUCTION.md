@@ -1,4 +1,4 @@
-Team Mentor : Krishna Pai
+## Team Mentor : Krishna Pai
 |Sr.no.|Name of team members|Roll No.|Branch|Hobbies|Address|Photo|
 |------|-------------------|--------|------|-------|-------|-----|
 |1.|Prathamesh Chitnis|139|Computer Science| Playing games, Reading Books| GRBC Gokak|<img src="https://github.com/A-division-2021-22/Group5repo/blob/main/WhatsApp%20Image%202022-05-15%20at%206.49.40%20AM.jpeg?raw=true" width="80" height="100">|
