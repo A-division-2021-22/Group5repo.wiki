@@ -1,4 +1,4 @@
-# 2.Problem Definition
+
 ##  Need statement:
    ###  Automatic feeder for animals and birds Animal and bird welfare NGOs approached our students to design and develop an automated food and water feeder. This feeder can be placed indoors or outdoors for a prompt supply of food and water to stray animals and birds.
           
