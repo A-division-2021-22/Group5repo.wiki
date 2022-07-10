@@ -21,3 +21,4 @@ MT= V*Resistivity of acrylic
   =3.014*1.19
 MT=3.586
 
+Load=MT +M-wheel +M-motor*4 +M-Top layer
