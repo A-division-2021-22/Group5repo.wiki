@@ -1,4 +1,4 @@
-### Scrum meeting:-Held by our mentor Krishna Pai on 9/7/2022 at afternoon 12.40pm and the meeting was conducted for 20 min.
+### Scrum meeting:-Held by our mentor Krishna Pai on 9/7/2022 at 12.40pm and the meeting was conducted for 20 min.
 ## He discussed some important information and some key points regarding our project.
  1.Our project work should start as early as possible and it should be completed before our 2nd minor exam..so that we can concentrate on our academics and prepare for our schedulded exams.
 
