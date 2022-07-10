@@ -28,7 +28,7 @@ Load=MT +M-wheel +M-motor*4 +M-Top layer
 LSM= 1.206/4
    = 0.3015Kg
 
-Force= Lsm*u
+Force= Lsm * u
      = 0.3015*0.5
      = 0.15075
 
