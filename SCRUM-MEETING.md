@@ -4,7 +4,7 @@
 
  2.Sir also informed about are final examination of ENGINNERING EXPLORATION that there will be 2 presentations where one will be evaluated by our own mentors and the another one will be judged by BVB staff. and he further said us that individual team member has to explain about the project as individual evaluation will be done.
 
-3.And there will be a prayogvasant exhibition where are projects will be exhibited to all the public and we will be showcasting them our model,and explaining about our project.
+3.And there will be a prayogvasant exhibition where are projects will be exhibited to  the public and we will be showcasting them our model,and explaining about our project.
 
 4.Therefore he concluded the meeting by giving us the motivation to  complete our project.
 
