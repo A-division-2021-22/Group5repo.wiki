@@ -24,3 +24,14 @@ MT=3.586
 Load=MT +M-wheel +M-motor*4 +M-Top layer
 =3.586+0.015+300*4+3
 =1.206N
+
+LSM= 1.206/4
+   = 0.3015Kg
+
+Force= Lsm*u
+     = 0.3015*0.5
+     = 0.15075
+Torque= F*r
+      = 0.15075*4.5 
+Torque= 1.02
+
