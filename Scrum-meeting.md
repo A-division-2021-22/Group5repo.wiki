@@ -1,5 +1,5 @@
 ### Scrum meeting:-Held by our mentor Prof Krishna Pai on 9/7/2022 at 12.40pm and the meeting was conducted for 20 min.
-## He discussed some important information and some key points regarding our project.
+## Sir discussed some important information and some key points regarding our project, which are listed below:-
  1.Our project work should start as early as possible and it should be completed before our 2nd minor exam..so that we can concentrate on our academics and prepare for our schedulded exams.
 
  2.Sir also informed about are final examination of ENGINNERING EXPLORATION that there will be 2 presentations where one will be evaluated by our own mentors and the another one will be judged by BVB staff. and he further said us that individual team member has to explain about the project as individual evaluation will be done.
