@@ -1,19 +1,23 @@
 ### CALCULATIONS:
-Mass of the wheel-0.015kg
+Mass of the wheel=0.015kg
 
-Mass of motor-300gm(each)
+Mass of motor=300gm(each)
 
-resistivity of acrylic-1.15
+resistivity of acrylic=1.15
 
-Mass of top layer-3kg
+Mass of top layer=3kg
 
-cofficient of friction-0.5
+coefficient of friction=0.5
 
 
-Volume of cylinder=Pir^2h
+Volume of cylinder=pir^2h
 
                   radius=8cm
 
                   height=15cm
 
-                  3.14*8^2*15=3.014
+                  3.14*8^2*15=3.014 cubic centimetres
+MT= V*Resistivity of acrylic
+  =3.014*1.19
+MT=3.586
+
