@@ -28,11 +28,29 @@ Load=MT +M-wheel +M-motor * 4 +M-Top layer
 LSM= 1.206/4
    = 0.3015Kg
 
-Force= Lsm * u
+Force= Lsm * mu
      = 0.3015*0.5
      = 0.15075
 
 Torque= F*r
       = 0.15075*4.5 
 Torque= 1.02
+
+The force required is 1.02
+hence we require 4
+DC gear motor of 300 rpm
+Power required
+
+5V                                                12V
+Arduino                                          300 rpm of DC motor*4
+Sensor                                            300*4=1200mA
+Actuator                                          1200*1.5=1800mA
+Drivers
+=750mA
+1800mA @ 12V =1.8A
+750mA @ 5V=.75A
+ 
+
+                                         
+
 
