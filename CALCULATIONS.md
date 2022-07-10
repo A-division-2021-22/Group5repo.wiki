@@ -17,12 +17,12 @@ Volume of cylinder=pir^2h
                   height=15cm
 
                   3.14*8^2*15=3.014 cubic centimetres
-MT= V*Resistivity of acrylic
-  =3.014*1.19
+MT= V * Resistivity of acrylic
+  =3.014 * 1.19
 MT=3.586
 
-Load=MT +M-wheel +M-motor*4 +M-Top layer
-=3.586+0.015+300*4+3
+Load=MT +M-wheel +M-motor * 4 +M-Top layer
+=3.586+0.015+300 * 4+3
 =1.206N
 
 LSM= 1.206/4
