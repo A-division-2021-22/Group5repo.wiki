@@ -45,16 +45,26 @@ DC gear motor of 300 rpm
 Power required
 
 5V
-                                                12V
+                                                
 Arduino 
-                                        300 rpm of DC motor*4
+                                       
 Sensor 
-                                           300*4=1200mA
+                                       
 Actuator
-                                          1200*1.5=1800mA
+                                          
 Drivers
 
 =750mA
+
+12V
+
+300rpm DC motor*4
+
+300*4=1200mA
+
+300*4=1200mA
+
+1200*1.5=1800mA
 
 1800mA @ 12V =1.8A
 
