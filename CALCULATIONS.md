@@ -37,8 +37,11 @@ Torque= F*r
 Torque= 1.02
 
 The force required is 1.02
+
 hence we require 4
+
 DC gear motor of 300 rpm
+
 Power required
 
 5V                                                12V
