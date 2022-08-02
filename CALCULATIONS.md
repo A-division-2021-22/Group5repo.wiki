@@ -16,4 +16,20 @@
 The torque obtained is 9.45,Hence we require servo motor(TOWER PRO MG996R). 
 
 
+
+
 # Power calculations:
+Voltage=5v
+Arudino UNO=1
+servo motor=1
+bluetooth sensor(ESP32WROOM32)=1
+
+Power=200ma*1+100ma*1+8ma*1
+     =200+100+8
+     =308ma
+
+P=308*Factor of safety
+     =308*1.5
+     =462ma 
+
+The power
