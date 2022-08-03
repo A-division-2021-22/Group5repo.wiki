@@ -24,3 +24,15 @@
 
 
 
+2
+
+![ethics assigmt](https://user-images.githubusercontent.com/105357692/182563609-f6a93941-a8e5-40c8-b96b-0fb04ba268df.jpeg)
+
+![sa1](https://user-images.githubusercontent.com/105357692/182565051-df23f276-1e66-4a45-9231-410a2d9e7a61.jpeg)
+
+
+![sa 2](https://user-images.githubusercontent.com/105357692/182565144-9ebbf097-6b73-4cf6-8e68-e0d40173c290.jpeg)
+
+![sa 3](https://user-images.githubusercontent.com/105357692/182565178-707f4cc1-622f-4fe9-83a7-0558e56f029d.jpeg)
+
+
