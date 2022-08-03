@@ -60,4 +60,5 @@ Bluetooth sensor(ESP32WROOM32)=1
      =308*1.5
 
      =462ma 
+so hence we require 5v 700ma adapter operating voltage(5)we need.
 
