@@ -11,16 +11,20 @@ Brad knows he could repair the bike  according to the customer's wishes, but if 
 
 ### RESOLVING THE CASE STUDY.
 1 a) What is the ethical dilemma  in the case study ?
+
 -> When Brad inspects the bike the cable are made up of low quality material and snapped. The customer had specifically requested bike has to be repaired
 but no aesthetic changes should make bike . But Brad's design for the bike will change look but , it will make the bike more durable. But according to customers specification when brad goes to design bike will break down in few months .
  
   b)What are the possible solutions ?
+
  -> * AS Brad make design according to the customer and he tells about customer's design disadvantages that bike will breakdown.
+
     * Brad will tell about defaults of bike to customer and ask him permission for Brad's design improvements will be cost low .  
   
   c)Mention which solution did you choose ? Justify by relating it to NPSE canons/code of ethics .
   -> Solution 2
-    * Canon 1 : The bike should hold safety , health and welfare of public and customer .
+    * Canon 1 : The bike should hold safety , health and welfare of public and customer.
+
     *Canon 4 : As Brad can take permission from the customer to customize his bike his faithful agents or trusts and shall avoid conflicts of interests.
   
  
@@ -29,19 +33,32 @@ but no aesthetic changes should make bike . But Brad's design for the bike will 
 1
 Electricity : 
 Emission factor : 0.32kg of co2 /kwh
+
 Electricity cost : Rs 6
+
 Time : 6  hours ,365 days.
+
 Incandescent bulb : 90 W .
+
 LED bulb : 40 W .
+
 a)Total usage in daily .
+
  90 * 6=540wh.
+
      =0.54kwh
+
      = 0.54 * 365
+
       =197.1 kwh .
+
 Cost=197.1 * 6
      =1.1826 Rs
+
 Emission = 197.1 * 0.32
+
          =161.62kgco2/kwh.
+
 b) LED=40W
 Total usage in day 
 40 * 6=240kwh
@@ -124,6 +141,13 @@ SOLUTION:
 
    and according to NSPE(canon2)and (canon4)where braid can successfully and Efficently do his work and can gain trust of the employee and avoid 
    conflicts of interest
+
+
+SUSTAINABILITY ASSSIGNMENT:
+
+ELECTRICITY:
+
+
 
 
 
