@@ -57,6 +57,36 @@ Emission
 Saving Money=627 Rs .
 Emission=89.788kg of co2. 
 
+Fan
+10hrs\day at 75w\hr
+=0.075kw/hr
+for 60 days=10*60= 600hrs.
+Power=0.075*600
+=45kwh.
+Total=89.788+14.4
+=1041.88kg of c02.
+@ 6Rs kwh
+=2880*6
+=17,280 .
+
+C)Transportation 
+Bike
+considering a average distance coverage of 5km\day at 60km\1ltr.
+Distance=270*5
+       =1350 kms.
+Mileage=60km\1ltr
+Fuel=1350\60
+  =22.5ltr(petrol).
+Annual Cost=22.5*108
+           =2430 Rs .
+Carbon=22.5*2.325
+      =52.31kgco2.
+
+Cooking (LPG): NA .
+
+
+
+
 
 
 
