@@ -9,7 +9,7 @@ When Brad goes to the repair the bike , he finds out the customer had specially 
 
 Brad knows he could repair the bike  according to the customer's wishes, but if he does , the bike will break down again in few months , perhaps dangerously. However , if he implements his design improvements , he risks going against his manager and wishes of customer .
 
-RESOLVING THE CASE STUDY.
+### RESOLVING THE CASE STUDY.
 1 a) What is the ethical dilemma  in the case study ?
 -> When Brad inspects the bike the cable are made up of low quality material and snapped. The customer had specifically requested bike has to be repaired
 but no aesthetic changes should make bike . But Brad's design for the bike will change look but , it will make the bike more durable. But according to customers specification when brad goes to design bike will break down in few months .
