@@ -25,6 +25,38 @@ but no aesthetic changes should make bike . But Brad's design for the bike will 
   
  
 
+### Sustainability Assignment .
+1
+Electricity : 
+Emission factor : 0.32kg of co2 /kwh
+Electricity cost : Rs 6
+Time : 6  hours ,365 days.
+Incandescent bulb : 90 W .
+LED bulb : 40 W .
+a)Total usage in daily .
+ 90*6=540wh.
+     =0.54kwh
+     = 0.54*365
+      =197.1 kwh .
+Cost=197.1*6
+     =1.1826 Rs
+Emission = 197.1*0.32
+         =161.62kgco2/kwh.
+b) LED=40W
+Total usage in day 
+40*6=240kwh
+    =0.24kwh
+Yearly usage
+ = 0.24*365
+=87.6kwh
+Cost=87.6*6
+  =525.6Rs
+Emission
+= 8.76*0.82
+=71.832kg of c02.
+Saving Money=627 Rs .
+Emission=89.788kg of co2. 
+
 
 
 
