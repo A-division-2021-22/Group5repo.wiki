@@ -7,7 +7,23 @@ custom designed , and that the customer simply did not  know what materials best
  
 When Brad goes to the repair the bike , he finds out the customer had specially  requested that the bike be repaired ,but no aesthetic changes should be made to bike. Brad's b design for the bike will change the look of the bike , but it will also make the bike more durable. When Brad goes to the manager and asks him what to do, his manager tells him that " the customer is always right " and he should repair the bike as customer requested.
 
-Brad knows he could repair the bike  according to the customer's wishes, but if he does , the bike will break down again in few months , perhaps dangerously. However , if he implements his design improvements , he risks going against his manager and wishes of customer 
+Brad knows he could repair the bike  according to the customer's wishes, but if he does , the bike will break down again in few months , perhaps dangerously. However , if he implements his design improvements , he risks going against his manager and wishes of customer .
+
+RESOLVING THE CASE STUDY.
+1 a) What is the ethical dilemma  in the case study ?
+-> When Brad inspects the bike the cable are made up of low quality material and snapped. The customer had specifically requested bike has to be repaired
+but no aesthetic changes should make bike . But Brad's design for the bike will change look but , it will make the bike more durable. But according to customers specification when brad goes to design bike will break down in few months .
+ 
+  b)What are the possible solutions ?
+ -> * AS Brad make design according to the customer and he tells about customer's design disadvantages that bike will breakdown.
+    * Brad will tell about defaults of bike to customer and ask him permission for Brad's design improvements will be cost low .  
+  
+  c)Mention which solution did you choose ? Justify by relating it to NPSE canons/code of ethics .
+  -> Solution 2
+    * Canon 1 : The bike should hold safety , health and welfare of public and customer .
+    *Canon 4 : As Brad can take permission from the customer to customize his bike his faithful agents or trusts and shall avoid conflicts of interests.
+  
+ 
 
 
 
