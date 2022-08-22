@@ -1,23 +1,23 @@
-ROLL NO:
+### ROLL NO:139
 
 ### Electricity : 
 
 Emission factor : 0.32kg of co2 /kwh
 
 
-Electricity cost : Rs 6
+Electricity cost : RS 6
 
 
-Time : 6  hours ,365 days.
+Time : 6 hours ,365 days
 
 
-Incandescent bulb : 90 W .
+Incandescent bulb : 90 W
 
 
-LED bulb : 40 W .
+LED bulb : 40 W
 
 
-a)Total usage in daily .
+a)Total usage in daily:
 
 
  90 * 6=540wh.
@@ -28,15 +28,15 @@ a)Total usage in daily .
 
       =197.1 kwh .
 
-Cost=197.1 * 6
+b) Cost=197.1 * 6
 
      =1.1826 Rs
 
-Emission = 197.1 * 0.32
+c)Emission = 197.1 * 0.32
 
          =161.62kgco2/kwh.
 
-b) LED=40W
+2) LED=40W
 
 Total usage in day 
 
