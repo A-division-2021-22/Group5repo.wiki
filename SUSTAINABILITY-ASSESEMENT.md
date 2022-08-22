@@ -217,6 +217,48 @@ Yearly carbon footprint =26.92*2.9=78.06 Kg of CO2
 
 
 
+ROLL NO:
+1) Emission factor = 0.82kgCO2/kwh. 
+
+      Electricity cost = 5.45 Rupees.
+         
+      Total usage in a day = 90*6=540wh
+                                 =0.54kwh.
+
+      Yearly usage = 0.54*365 = 197.1kwh.
+
+      Cost = 197.1*6 = 1182.6Rupees.
+     
+      Emission =1971*0.82 = 161.62 CO2/kwh.
+
+      Led 40w: 
+
+      Total usage in a day 40*6 = 0.24kwh.
+
+      Yearly usage 0.24*365 = 87.6kwh.
+
+      Emission 87.6*0.82 = 71.832kgCO2/kwh.
+
+      Money saved = 627rupees.
+
+   2) Cooking:
+      LPG gas cylinder we are using for 2cups rice and 1 cup dal.
+
+      Time taken (in mins) = 30 min.
+
+      Time taken (in hours) = 0.5hrs.
+
+      Yearly time taken = 0.5*365 = 182.5 hours.
+
+      Yearly money spent =  182.5 *1000 = 182500.
+
+      Yearly carbon footprint = 182.5*0.82 = 149.65 kg of CO2.
+
+
+ 
+              
+    
+
 
 
 
