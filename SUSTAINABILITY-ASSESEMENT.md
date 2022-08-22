@@ -255,8 +255,64 @@ ROLL NO:
       Yearly carbon footprint = 182.5*0.82 = 149.65 kg of CO2.
 
 
- 
-              
+
+
+ROLL NO: 
+Elecricity
+fan
+ 10 hr clay at 1's w/hr=0.075 kw/hr
+
+for 60 days=10*60=600hrs
+
+power consumption =.075*600
+
+=45 kw/hr
+
+carbon=45*.32=14.4 kgco2/kwh
+
+total=89.785+14.4
+
+=104.188kgco2/kwh
+
+gyser=5.45
+
+=2880*5.45
+
+=15.695
+
+Transportation
+
+bike
+
+average distance50km a aday at 70 km/hr
+
+distance=70*50
+
+=13.5kms
+
+mileage=70 km/hr
+
+fuel=113500/60
+
+=225l petrol
+
+annual cost=225*110
+
+=24.750rs
+
+carbon=225*2.325
+
+=532.125kgco2
+
+
+
+
+
+
+
+
+
+
     
 
 
